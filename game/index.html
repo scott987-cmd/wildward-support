@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Play Wildward on iPhone Duo. Scout a coral reef on the open inner display or command your animal guardians on the outer display. Try five trails free.">
+  <title>Wildward on iPhone Duo · Animal Tower Defense</title>
+  <style>
+    :root { color-scheme: light; --pine: #14382f; --paper: #fbf7ec; --line: #cecdbd; --muted: #496057; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--pine); font: 1.05rem/1.55 "Atkinson Hyperlegible Next", system-ui, sans-serif; }
+    .wrap { width: min(76rem,100%); margin: auto; padding-inline: clamp(1.1rem,4.5vw,4.5rem); }
+    header { border-bottom: 1px solid var(--line); }
+    header .wrap, footer .wrap { display: flex; align-items: baseline; gap: 1.3rem; flex-wrap: wrap; padding-block: 1.1rem; }
+    .brand, h1, h2 { font-family: "DM Serif Text",Georgia,serif; }
+    .brand { font-weight: bold; font-size: 1.6rem; margin-right: auto; }
+    h1 { margin: 0; font-size: clamp(2.8rem,6.8vw,5.5rem); line-height: 1; letter-spacing: -.035em; }
+    h2 { font-size: clamp(1.65rem,3vw,2.35rem); line-height: 1.1; margin: 0 0 .7rem; }
+    p { margin: .65rem 0 0; max-width: 57ch; }
+    a { color: var(--pine); text-underline-offset: .22em; } a:focus-visible, video:focus-visible { outline: 3px solid #bb6b20; outline-offset: 3px; }
+    .intro { display: grid; grid-template-columns: 1fr .92fr; align-items: end; gap: 2rem; padding: clamp(2.2rem,6vw,5rem) 0 1.5rem; }
+    .intro p { font-size: clamp(1.02rem,1.8vw,1.3rem); color: var(--muted); margin: 0; }
+    video, figure img { display: block; width: 100%; height: auto; aspect-ratio: 1920/886; border-radius: .7rem; background: var(--pine); }
+    figure { margin: 0; }
+    .duo { display: grid; grid-template-columns: minmax(0,2.08fr) minmax(0,1fr); gap: clamp(.75rem,2.4vw,2rem); align-items: end; margin-bottom: clamp(2rem,5vw,4rem); }
+    .duo img { aspect-ratio: auto; height: auto; border: 1px solid var(--line); }
+    figcaption { color: var(--muted); font-size: .88rem; padding-top: .45rem; }
+    .film { margin-top: 1rem; }
+    .features { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem,4vw,3.5rem); margin: 3rem 0; }
+    .features img { margin-bottom: 1.1rem; }
+    .price { padding: clamp(1.4rem,4vw,2.5rem); margin-bottom: 3rem; border-radius: .7rem; background: #e7eddf; }
+    footer { border-top: 1px solid var(--line); font-size: .95rem; }
+    footer span { margin-right: auto; }
+    @media (max-width: 680px) { .intro,.features { grid-template-columns: 1fr; gap: 1.25rem; } .features { gap: 2rem; margin: 2rem 0; } }
+  </style>
+</head>
+<body>
+  <header><div class="wrap"><span class="brand">Wildward</span><a href="#expeditions">Free expeditions</a></div></header>
+  <main class="wrap">
+    <div class="intro"><h1>Guard the reef on iPhone&nbsp;Duo</h1><p>Open the 7.6-inch inner display and trace the two paths through Coral Crossing together. On the 5.4-inch outer display, tap a lookout and choose who guards the bend. Can you spot Dolphin’s bubble ring before it hits?</p></div>
+    <div class="duo" aria-label="Two views of Coral Crossing on the iPhone Duo simulator">
+      <figure><a href="duo-inner.jpg"><img src="duo-inner.jpg" alt="The open iPhone Duo shows Coral Crossing and the guardian cards across its inner display."></a><figcaption>Inner display · Scout both approaches</figcaption></figure>
+      <figure><a href="duo-outer.jpg"><img src="duo-outer.jpg" alt="Coral Crossing in the upright outer display with four guardian cards along the bottom."></a><figcaption>Outer display · Command your reef team</figcaption></figure>
+    </div>
+    <h2>Watch the guardians in action</h2>
+    <figure class="film">
+    <video controls muted playsinline preload="metadata" poster="wildward-poster.jpg" aria-label="Wildward gameplay trailer">
+      <source src="wildward-trailer.mp4" type="video/mp4">
+      <a href="wildward-trailer.mp4">Watch the Wildward gameplay trailer</a>
+    </video>
+    <figcaption>27 seconds of gameplay on the iPhone 17 Pro Max simulator. The two reef views above were captured on the iPhone Duo simulator.</figcaption></figure>
+    <div class="features">
+      <section><figure><img src="reef-lookouts.jpg" width="960" height="443" loading="lazy" alt="Ocean guardians face the winding trail in Coral Crossing."></figure><h2>Read the trail</h2><p>Put a dolphin beside the bend to slow a raider, or give a rabbit a long stretch of road for its Carrot Comet. Rotate the map, try two upgrade paths for each of the 65 guardians and collect the relic when the trail is safe.</p></section>
+      <section><figure><img src="mouse-dance.jpg" width="960" height="443" loading="lazy" alt="The mouse demonstrates a dance step in the English field journal."></figure><h2>Step along with Mouse</h2><p>Open the field journal, choose Mouse and tap Dance. Follow the English action on screen as Mouse steps and claps. Switch on sound to hear each cue. Game audio starts muted.</p></section>
+    </div>
+    <section class="price" id="expeditions"><h2>Five free first trails</h2><p>Start with land, sky, ocean, Ice Age or dinosaurs. Each opening trail has five waves, two bosses and a relic to collect. Replay it as often as you like. One optional Full Expeditions purchase adds the other 45 trails. The U.S. price is $1.99. Purchase and restore controls are in the grown-ups’ area.</p></section>
+  </main>
+  <footer><div class="wrap"><span>Wildward for iPhone and iPad</span><a href="https://scott987-cmd.github.io/wildward-support/">Support</a><a href="https://scott987-cmd.github.io/wildward-support/privacy.html">Privacy policy</a></div></footer>
+</body>
+</html>
